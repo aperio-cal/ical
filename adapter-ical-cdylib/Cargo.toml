@@ -1,5 +1,5 @@
 [package]
-name = "cal-adapter-ical-cdylib"
+name = "adapter-ical-cdylib"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
@@ -13,7 +13,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 plugin-sdk.workspace = true
-cal-adapter-ical-plugin = { path = "../cal-adapter-ical-plugin" }
+adapter-ical-plugin = { path = "../adapter-ical-plugin" }
 
 [lints]
 workspace = true

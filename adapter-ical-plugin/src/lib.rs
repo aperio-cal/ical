@@ -27,7 +27,7 @@
 
 use std::os::raw::{c_char, c_void};
 
-use cal_adapter_ical::{Credentials as IcalCredentials, IcalAccountConfig, IcalAdapter};
+use adapter_ical::{Credentials as IcalCredentials, IcalAccountConfig, IcalAdapter};
 use cal_core::adapter::{Capability, Credentials as CalCredentials};
 use cal_core::types::DateRange;
 use cal_core::CalendarFeature;

@@ -16,7 +16,7 @@
 //!     edit events the user needs a CalDAV account or the local
 //!     adapter).
 //!
-//! Parsing reuses [`cal_adapter_caldav::mapping::parse_calendar_data`]
+//! Parsing reuses [`adapter_caldav::mapping::parse_calendar_data`]
 //! — the iCal feed body and a CalDAV REPORT's CALDATA blob are the
 //! same syntax (VCALENDAR with VEVENTs), so a single parser covers
 //! both.
@@ -24,9 +24,9 @@
 use std::sync::Mutex;
 use std::time::Duration;
 
+use adapter_caldav::mapping;
 use async_trait::async_trait;
 use base64::Engine;
-use cal_adapter_caldav::mapping;
 use cal_core::{
     Adapter, AuthToken, Calendar, CalendarFeature, Capability, ContainerColor,
     Credentials as CoreCredentials, DateRange, Error, Event, FreeBusy, NewEvent, Result,

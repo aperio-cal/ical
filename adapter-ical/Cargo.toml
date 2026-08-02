@@ -1,5 +1,5 @@
 [package]
-name = "cal-adapter-ical"
+name = "adapter-ical"
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
@@ -16,7 +16,7 @@ cal-core.workspace = true
 # so the two read paths can't drift. If a third consumer shows up
 # (Google ICS export, Microsoft .ics import), this is the moment to
 # extract the parser into its own crate.
-cal-adapter-caldav = { path = "../cal-adapter-caldav" }
+adapter-caldav = { path = "../adapter-caldav" }
 chrono.workspace = true
 reqwest.workspace = true
 serde.workspace = true
